@@ -1,0 +1,2 @@
+dataset_name,model_name,n_test,accuracy,balanced_accuracy,auc_roc,precision,specificity,sensitivity,recall,f1_score,tp,tn,fp,fn
+ewa-db,ewa-db-fix,180,0.576327433628319,0.650326427945624,0.728103891699404,0.0746268656716418,0.568945538818077,0.731707317073171,0.731707317073171,0.135440180586907,30,491,372,11
